@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auraxis · Sistemas e automação para empresas</title>
+<meta name="description" content="A Auraxis cria sistemas e automação para empresas: LicitaPro (licitações), Arremate (robô de lances) e LojaPro (lojas).">
+<meta name="theme-color" content="#0E1B2E">
+<meta property="og:title" content="Auraxis · Sistemas e automação para empresas">
+<meta property="og:description" content="LicitaPro, Arremate e LojaPro: sistemas que tiram o trabalho repetitivo da sua empresa.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://auraxistec.com.br/">
+<meta property="og:locale" content="pt_BR">
+<link rel="canonical" href="https://auraxistec.com.br/">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{
+  --noite:#0E1B2E; --noite2:#16263F; --aura:#F59E0B; --ambar:#B45309; --aco:#475569;
+  --fundo:#F4F6F9; --linha:#E2E8F0; --branco:#FFFFFF;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--noite);background:var(--fundo);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:var(--ambar)}
+.caixa{max-width:1120px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--aura);outline-offset:3px;border-radius:6px}
+
+/* Topo */
+header{position:sticky;top:0;z-index:10;background:rgba(14,27,46,.96);backdrop-filter:blur(8px)}
+.topo{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font-weight:700;font-size:22px;letter-spacing:-.5px}
+.marca svg{width:36px;height:36px;flex:none}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{color:#CBD5E1;text-decoration:none;font-size:15px;font-weight:500;padding:10px 12px;border-radius:8px}
+nav a:hover{color:#fff;background:rgba(255,255,255,.07)}
+@media (max-width:640px){nav a.opc{display:none}}
+
+/* Início */
+.heroi{background:var(--noite);color:#fff;padding:88px 0 96px;overflow:hidden;position:relative}
+.heroi .caixa{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center}
+.selo{display:inline-block;color:var(--aura);font-size:14px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:16px}
+.heroi h1{margin:0 0 20px;font-size:clamp(34px,5.2vw,56px);line-height:1.08;letter-spacing:-1.5px;font-weight:700}
+.heroi h1 em{font-style:normal;color:var(--aura)}
+.heroi p{margin:0 0 32px;font-size:19px;color:#CBD5E1;max-width:560px}
+.botoes{display:flex;gap:12px;flex-wrap:wrap}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.bt svg{width:18px;height:18px;flex:none}
+.bt-ouro{background:var(--aura);color:var(--noite)}
+.bt-ouro:hover{background:#FBBF24}
+.bt-vazado{color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}
+.bt-vazado:hover{box-shadow:inset 0 0 0 1.5px #fff}
+.bt-escuro{background:var(--noite);color:#fff}
+.bt-escuro:hover{background:var(--noite2)}
+.bt-claro{color:var(--noite);box-shadow:inset 0 0 0 1.5px var(--linha);background:#fff}
+.bt-claro:hover{box-shadow:inset 0 0 0 1.5px var(--aco)}
+.simbolo-grande{display:flex;justify-content:center}
+.simbolo-grande svg{width:100%;max-width:300px;height:auto}
+@media (max-width:820px){
+  .heroi{padding:56px 0 64px}
+  .heroi .caixa{grid-template-columns:1fr}
+  .simbolo-grande{display:none}
+}
+
+/* Números rápidos */
+.faixa{background:#fff;border-bottom:1px solid var(--linha)}
+.faixa .caixa{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding-top:28px;padding-bottom:28px}
+.faixa .caixa>div{display:flex;gap:12px;align-items:flex-start}
+.faixa svg{width:28px;height:28px;flex:none;color:var(--ambar);margin-top:2px}
+.faixa b{display:block;font-size:16px}
+.faixa span{font-size:15px;color:var(--aco)}
+@media (max-width:820px){.faixa .caixa{grid-template-columns:1fr}}
+
+/* Seções */
+section{padding:80px 0}
+.titulo{max-width:680px;margin-bottom:40px}
+.titulo h2{margin:0 0 12px;font-size:clamp(28px,3.6vw,38px);letter-spacing:-1px;line-height:1.15}
+.titulo p{margin:0;color:var(--aco);font-size:18px}
+
+/* Cartões dos sistemas */
+.sistemas{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+@media (max-width:980px){.sistemas{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.sistemas{grid-template-columns:1fr}}
+.cartao{background:#fff;border-radius:18px;padding:28px;display:flex;flex-direction:column;gap:16px;box-shadow:0 1px 2px rgba(14,27,46,.06),inset 0 0 0 1px var(--linha)}
+.cartao .cab{display:flex;align-items:center;gap:14px}
+.icone-sis{width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:none}
+.icone-sis svg{width:28px;height:28px}
+.cartao h3{margin:0;font-size:22px;letter-spacing:-.4px}
+.cartao .sub{font-size:14px;color:var(--aco)}
+.cartao .sub b{color:var(--ambar);font-weight:600}
+.cartao p{margin:0;color:var(--aco);font-size:16px}
+.cartao ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.cartao li{font-size:13px;font-weight:500;background:var(--fundo);color:var(--noite);padding:5px 10px;border-radius:999px}
+.cartao .acoes{margin-top:auto;display:flex;flex-direction:column;gap:10px;padding-top:8px}
+.cartao .acoes .bt{width:100%}
+.etiqueta{align-self:flex-start;font-size:12px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.etq-pronto{background:#DCFCE7;color:#166534}
+.etq-breve{background:#FEF3C7;color:#92400E}
+.cartao.breve{background:transparent;box-shadow:inset 0 0 0 1.5px #CBD5E1;border:0}
+.nota{font-size:13px;color:var(--aco);text-align:center}
+
+/* Download */
+.download{background:#fff}
+.download .grade{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+@media (max-width:820px){.download .grade{grid-template-columns:1fr}}
+.passos{margin:0;padding:0;list-style:none;counter-reset:p;display:flex;flex-direction:column;gap:14px}
+.passos li{counter-increment:p;display:flex;gap:14px;align-items:flex-start;font-size:16px}
+.passos li::before{content:counter(p);flex:none;width:30px;height:30px;border-radius:50%;background:var(--noite);color:#fff;font-weight:600;font-size:14px;display:flex;align-items:center;justify-content:center}
+.aviso{background:#FFFBEB;border-radius:14px;padding:20px 22px;box-shadow:inset 0 0 0 1px #FDE68A}
+.aviso h3{margin:0 0 8px;font-size:17px;display:flex;align-items:center;gap:8px}
+.aviso h3 svg{width:20px;height:20px;color:var(--ambar)}
+.aviso p{margin:0 0 10px;font-size:15px;color:#44403C}
+.aviso p:last-child{margin:0}
+.kbd{font-weight:600;color:var(--noite);background:#fff;padding:1px 7px;border-radius:6px;box-shadow:inset 0 0 0 1px #E7E5E4;white-space:nowrap}
+
+/* Contato */
+.contato{background:var(--noite);color:#fff}
+.contato .titulo p{color:#CBD5E1}
+.contato .grade{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:760px}
+@media (max-width:640px){.contato .grade{grid-template-columns:1fr}}
+.canal{display:flex;gap:16px;align-items:center;background:var(--noite2);border-radius:16px;padding:22px;text-decoration:none;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+.canal:hover{box-shadow:inset 0 0 0 1.5px var(--aura)}
+.canal svg{width:30px;height:30px;flex:none;color:var(--aura)}
+.canal b{display:block;font-size:17px}
+.canal span{color:#CBD5E1;font-size:15px}
+
+footer{background:#0A1422;color:#94A3B8;font-size:14px;padding:28px 0}
+footer .caixa{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:#CBD5E1}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="caixa topo">
+    <a class="marca" href="#inicio" aria-label="Auraxis, voltar ao início">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M16 38 A54 54 0 0 1 104 38" fill="none" stroke="#F59E0B" stroke-width="7" stroke-linecap="round"/><path d="M24 104 L60 30 L96 104" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="80" r="9" fill="#F59E0B"/></svg>
+      Auraxis
+    </a>
+    <nav aria-label="Seções">
+      <a href="#sistemas">Sistemas</a>
+      <a class="opc" href="#baixar">Baixar</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="heroi">
+    <div class="caixa">
+      <div>
+        <span class="selo">Sistemas e automação para empresas</span>
+        <h1>Menos trabalho repetitivo, <em>mais resultado</em> para a sua empresa.</h1>
+        <p>A Auraxis cria sistemas sob medida para o dia a dia de quem vende: licitações, lances, lojas, orçamentos e financeiro. Tudo na nuvem, no computador e no celular.</p>
+        <div class="botoes">
+          <a class="bt bt-ouro" href="#sistemas">Conhecer os sistemas</a>
+          <a class="bt bt-vazado" href="#contato">Fale com a gente</a>
+        </div>
+      </div>
+      <div class="simbolo-grande">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M16 38 A54 54 0 0 1 104 38" fill="none" stroke="#F59E0B" stroke-width="5" stroke-linecap="round"/><path d="M24 104 L60 30 L96 104" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><circle cx="60" cy="80" r="8" fill="#F59E0B"/></svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="faixa">
+    <div class="caixa">
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7"/><path d="M17 15l2 2 3-4"/></svg>
+        <div><b>Feito com quem usa</b><span>Cada tela nasce do trabalho real de uma empresa.</span></div>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+        <div><b>Computador e celular</b><span>No navegador, no programa de Windows ou como app no celular.</span></div>
+      </div>
+      <div>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        <div><b>Cada empresa isolada</b><span>Dados separados por empresa, com login e permissões por pessoa.</span></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="sistemas">
+    <div class="caixa">
+      <div class="titulo">
+        <h2>Nossos sistemas</h2>
+        <p>Escolha o sistema e entre com o login da sua empresa. Ainda não é cliente? Fale com a gente.</p>
+      </div>
+
+      <div class="sistemas">
+
+        <!-- ===== LicitaPro ===== -->
+        <article class="cartao">
+          <div class="cab">
+            <span class="icone-sis" style="background:#0E1B2E;color:#F59E0B">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12l6-6"/></svg>
+            </span>
+            <div><h3>LicitaPro</h3><span class="sub">um sistema <b>Auraxis</b></span></div>
+          </div>
+          <span class="etiqueta etq-pronto">Disponível</span>
+          <p>Para empresas que vendem ao governo: acha os editais, acompanha cada processo e organiza tudo até o contrato e o pagamento.</p>
+          <ul>
+            <li>Busca de editais</li><li>Acompanhamento</li><li>Propostas</li><li>Lances</li><li>Contratos</li><li>Financeiro</li><li>Orçamentos</li>
+          </ul>
+          <div class="acoes">
+            <a class="bt bt-escuro" href="https://licitapro.auraxistec.com.br/">Acessar o LicitaPro
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="bt bt-claro" href="#baixar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+              Baixar para Windows</a>
+          </div>
+        </article>
+
+        <!-- ===== Arremate ===== -->
+        <article class="cartao">
+          <div class="cab">
+            <span class="icone-sis" style="background:#C2410C;color:#fff">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4l6 6M11 7l6 6M12.5 5.5l-6 6 4.5 4.5 6-6"/><path d="M8.5 13.5L3 19"/><path d="M13 21h8"/></svg>
+            </span>
+            <div><h3>Arremate</h3><span class="sub">um sistema <b>Auraxis</b></span></div>
+          </div>
+          <span class="etiqueta etq-pronto">Disponível</span>
+          <p>Acompanha a disputa ao vivo e dá os lances por você, sempre dentro do valor mínimo que você definiu, com botão de parar a qualquer momento.</p>
+          <ul>
+            <li>Lances automáticos</li><li>Valor mínimo por item</li><li>Disputa ao vivo</li><li>Vários computadores</li>
+          </ul>
+          <div class="acoes">
+            <a class="bt bt-escuro" href="https://arremate.auraxistec.com.br/">Acessar o Arremate
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <!-- ===== LojaPro (em breve) ===== -->
+        <article class="cartao breve">
+          <div class="cab">
+            <span class="icone-sis" style="background:#E2E8F0;color:#0E1B2E">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9l1.5-5h13L20 9"/><path d="M4 9h16v2a3 3 0 0 1-5.3 2 3 3 0 0 1-5.4 0A3 3 0 0 1 4 11z"/><path d="M5 13v7h14v-7"/></svg>
+            </span>
+            <div><h3>LojaPro</h3><span class="sub">um sistema <b>Auraxis</b></span></div>
+          </div>
+          <span class="etiqueta etq-breve">Em breve</span>
+          <p>Estoque, vendas e caixa para lojas: produtos com grade, venda bipando o código pelo celular ou leitor, fiado e relatórios.</p>
+          <ul>
+            <li>Estoque com grade</li><li>Vendas e caixa</li><li>Etiquetas</li><li>Fiado</li>
+          </ul>
+          <div class="acoes">
+            <a class="bt bt-claro" href="#contato">Quero saber quando lançar</a>
+          </div>
+        </article>
+
+        <!--
+          Para acrescentar um sistema: copie um <article class="cartao"> acima,
+          troque o nome, a descrição, os itens e o endereço do botão "Acessar".
+          Sistema ainda não lançado: use class="cartao breve" e a etiqueta "Em breve".
+        -->
+      </div>
+    </div>
+  </section>
+
+  <section id="baixar" class="download">
+    <div class="caixa">
+      <div class="titulo">
+        <h2>LicitaPro para Windows</h2>
+        <p>O programa abre o LicitaPro numa janela própria, sem depender do navegador. As atualizações chegam sozinhas.</p>
+      </div>
+      <div class="grade">
+        <div>
+          <ol class="passos">
+            <li>Baixe o instalador (cerca de 80 MB).</li>
+            <li>Abra o arquivo baixado e siga a instalação.</li>
+            <li>O atalho do LicitaPro aparece na área de trabalho.</li>
+            <li>Entre com o link da sua empresa e o seu login, como no navegador.</li>
+          </ol>
+          <div class="botoes" style="margin-top:28px">
+            <a class="bt bt-escuro" href="https://github.com/edinardorlf-netizen/auraxis-site/releases/latest/download/Instalar-LicitaPro.exe">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+              Baixar para Windows</a>
+          </div>
+          <p class="nota" style="text-align:left;margin-top:10px">Windows 10 ou 11, 64 bits.</p>
+        </div>
+        <div class="aviso" role="note">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/></svg>
+            O Windows pode mostrar um aviso</h3>
+          <p>Na primeira instalação pode aparecer a tela azul <b>“O Windows protegeu o computador”</b>. Isso acontece porque o programa ainda não tem assinatura digital paga, não porque haja algo errado.</p>
+          <p>Para continuar, clique em <span class="kbd">Mais informações</span> e depois em <span class="kbd">Executar assim mesmo</span>. O aviso só aparece na instalação.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="contato">
+    <div class="caixa">
+      <div class="titulo">
+        <h2>Fale com a Auraxis</h2>
+        <p>Quer usar um dos sistemas, tirar uma dúvida ou pedir um sistema para a sua empresa? Chame a gente.</p>
+      </div>
+      <div class="grade">
+        <a class="canal" href="https://wa.me/5538997412120?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Auraxis.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.4A9 9 0 1 1 21 12z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1c-1-.4-1.6-1-2-2l1-1-1-2z"/></svg>
+          <div><b>WhatsApp</b><span>(38) 9 9741-2120</span></div>
+        </a>
+        <a class="canal" href="mailto:auraxistecnologia@gmail.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+          <div><b>E-mail</b><span>auraxistecnologia@gmail.com</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="caixa">
+    <span>© <span id="ano">2026</span> Auraxis · Sistemas e automação para empresas</span>
+    <span><a href="https://licitapro.auraxistec.com.br/">LicitaPro</a> · <a href="https://arremate.auraxistec.com.br/">Arremate</a></span>
+  </div>
+</footer>
+<script>document.getElementById("ano").textContent=new Date().getFullYear();</script>
+</body>
+</html>
